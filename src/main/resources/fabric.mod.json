@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "cottage_exterior",
+	"version": "${version}",
+	"name": "Fae & Feather's Cottage Exteriors",
+	"description": "Cottage Exteriors adds various decorative blocks for the exterior of your cottage core home",
+	"authors": [
+		"Tyton337",
+		"KJShroomish"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/cottage_exterior/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.fae_feather.cottage_exterior.CottageExterior"
+		],
+		"client": [
+			"com.fae_feather.cottage_exterior.CottageExteriorClient"
+		],
+		"fabric-datagen": [
+			"com.fae_feather.cottage_exterior.CottageExteriorDataGenerator"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}

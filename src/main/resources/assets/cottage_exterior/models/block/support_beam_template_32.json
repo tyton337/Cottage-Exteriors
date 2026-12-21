@@ -1,0 +1,88 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "#beam"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"thirdperson_lefthand": {
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_righthand": {
+			"scale": [0.73, 0.4, 0.4]
+		},
+		"firstperson_lefthand": {
+			"translation": [1.75, 0, 0],
+			"scale": [0.75, 0.4, 0.4]
+		},
+		"ground": {
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"gui": {
+			"rotation": [0, 0, 0],
+			"scale": [0.75, 0.75, 0.75]
+		}
+	},
+	"elements": [
+		{
+			"name": "Small Diamond",
+			"from": [7.80366, 5.96468, 15.2],
+			"to": [9.80366, 14.56468, 16],
+			"rotation": {"angle": 45, "axis": "z", "origin": [12.80366, 4.18234, 16.1]},
+			"faces": {
+				"north": {"uv": [3.91092, 5, 11.12051, 3], "rotation": 90, "texture": "#beam"},
+				"east": {"uv": [4.87949, 4, 12.08908, 3], "rotation": 270, "texture": "#beam"},
+				"south": {"uv": [4.87949, 5, 12.08908, 3], "rotation": 270, "texture": "#beam"},
+				"west": {"uv": [4.87949, 4, 12.08908, 3], "rotation": 270, "texture": "#beam"},
+				"up": {"uv": [0, 5, 1, 3], "rotation": 270, "texture": "#beam"},
+				"down": {"uv": [0, 5, 1, 3], "rotation": 270, "texture": "#beam"}
+			}
+		},
+		{
+			"name": "Small Diamond",
+			"from": [6.19634, 5.96468, 15.2],
+			"to": [8.19634, 14.56468, 16],
+			"rotation": {"angle": -45, "axis": "z", "origin": [3.19634, 4.18234, 16.1]},
+			"faces": {
+				"north": {"uv": [3.91092, 3, 11.12051, 5], "rotation": 90, "texture": "#beam"},
+				"east": {"uv": [4.87949, 3, 12.08908, 4], "rotation": 270, "texture": "#beam"},
+				"south": {"uv": [4.87949, 3, 12.08908, 5], "rotation": 270, "texture": "#beam"},
+				"west": {"uv": [4.87949, 3, 12.08908, 4], "rotation": 270, "texture": "#beam"},
+				"up": {"uv": [0, 3, 1, 5], "rotation": 270, "texture": "#beam"},
+				"down": {"uv": [0, 3, 1, 5], "rotation": 270, "texture": "#beam"}
+			}
+		},
+		{
+			"name": "Small Diamond",
+			"from": [7.80366, 1.43532, 15.2],
+			"to": [9.80366, 10.03532, 16],
+			"rotation": {"angle": -45, "axis": "z", "origin": [12.80366, 11.81766, 16.1]},
+			"faces": {
+				"north": {"uv": [11.12051, 5, 3.91092, 3], "rotation": 90, "texture": "#beam"},
+				"east": {"uv": [12.08908, 4, 4.87949, 3], "rotation": 270, "texture": "#beam"},
+				"south": {"uv": [12.08908, 5, 4.87949, 3], "rotation": 270, "texture": "#beam"},
+				"west": {"uv": [12.08908, 4, 4.87949, 3], "rotation": 270, "texture": "#beam"},
+				"up": {"uv": [1, 5, 0, 3], "rotation": 270, "texture": "#beam"},
+				"down": {"uv": [1, 5, 0, 3], "rotation": 270, "texture": "#beam"}
+			}
+		},
+		{
+			"name": "Small Diamond",
+			"from": [6.19634, 1.43532, 15.2],
+			"to": [8.19634, 10.03532, 16],
+			"rotation": {"angle": 45, "axis": "z", "origin": [3.19634, 11.81766, 16.1]},
+			"faces": {
+				"north": {"uv": [11.12051, 3, 3.91092, 5], "rotation": 90, "texture": "#beam"},
+				"east": {"uv": [12.08908, 3, 4.87949, 4], "rotation": 270, "texture": "#beam"},
+				"south": {"uv": [12.08908, 3, 4.87949, 5], "rotation": 270, "texture": "#beam"},
+				"west": {"uv": [12.08908, 3, 4.87949, 4], "rotation": 270, "texture": "#beam"},
+				"up": {"uv": [1, 3, 0, 5], "rotation": 270, "texture": "#beam"},
+				"down": {"uv": [1, 3, 0, 5], "rotation": 270, "texture": "#beam"}
+			}
+		}
+	]
+}
